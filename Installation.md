@@ -21,7 +21,7 @@ git clone https://github.com/Parham1258/VPS-Control-Panel
 > [!NOTE]
 > You should install python 3.12\
 > Linux: `sudo apt-get install python3.12` and `sudo apt install python3-pip` (May vary depending on distro)\
-> Windows: Install the latest python version at https://www.python.org/ and make sure to use "Add to PATH"\
+> Windows: Install the latest python version at https://www.python.org/ and make sure to use "Add to PATH"
 
 Next you should run the following
 ```sh
