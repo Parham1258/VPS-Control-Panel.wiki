@@ -22,7 +22,8 @@ git clone https://github.com/Parham1258/VPS-Control-Panel
 > You need git to run this command
 > If you're on Linux: `sudo apt install git`
 > You should also install python 3.12\
-> Linux: ```sh
+> Linux:
+```sh
 apt update && apt upgrade -y
 apt install software-properties-common -y
 add-apt-repository ppa:deadsnakes/ppa
@@ -30,6 +31,7 @@ apt update
 apt install python3.12 -y
 curl -sS https://bootstrap.pypa.io/get-pip.py
 ```
+> [!NOTE]
 > Windows: Install the latest python version at https://www.python.org/ and make sure to use "Add to PATH"
 
 Next you should run the following
@@ -47,12 +49,24 @@ To install packages
 
 Now run the main.py with python
 ```sh
-python main.py
+python3.12 main.py
 ```
 
 > [!NOTE]
-> The command might be either `python` or `python3` depending of your os\
-> If you're on linux, you can also use systemd to run it
+> If you're on linux, you can also use the systemd config bellow to run it
+```
+[Unit]
+Description=VPS Control Panel service
+After=multi-user.target
+[Service]
+Type=simple
+Restart=always
+ExecStart=python3.12 /path/to/vps control panel/main.py
+[Install]
+WantedBy=multi-user.target
+```
+> [!NOTE]
+> Write that with `sudo nano /etc/systemd/system/vps-control-panel.service`
 
 And that is all, you can use the panel now.
 
