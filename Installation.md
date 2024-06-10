@@ -1,12 +1,11 @@
-# Server Installation
 # Compatibility
 To install VPS Control Panel you need to have VMware Workstation installed  
 Bellow you can see a list of the supported VMware Workstation versions
-| Vmware Workstation version       | Supported          | Description                                                   |
-|----------------------------------|:------------------:|---------------------------------------------------------------|
-| VMware Workstation 17            | ✅                 | Latest version, This panel is also created with this version  |
-| VMware Workstation 16 and bellow | ⚠️ | **You shouldn't use old versions as they may have issues and vulnerabilities** *but if you still have to*, should work as long as there is a `vmrun` |
-| VMware Workstation 5 and bellow  | ❌ | There is no vmrun on these versions                                           |
+| Vmware Workstation version | Supported | Description                                                   |
+|----------------------------|:---------:|---------------------------------------------------------------|
+| 17+                        | ✅        | Latest version, This panel is also created with this version  |
+| 6 - 16                     | ⚠️        | You shouldn't use old versions as they may have issues and vulnerabilities, but if you still have to, it should work as long as `vmrun` is installed |
+| 1 - 5                      | ❌        | There is no `vmrun` on these versions                         |
 
 Compatible Operating Systems
 | OS         | Supported | Description                             |
