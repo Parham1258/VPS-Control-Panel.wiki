@@ -66,7 +66,12 @@ ExecStart=python3.12 /path/to/vps control panel/main.py
 WantedBy=multi-user.target
 ```
 > [!NOTE]
-> Write that with `sudo nano /etc/systemd/system/vps-control-panel.service`
+> Write that with `sudo nano /etc/systemd/system/vps-control-panel.service` and then do the commands bellow
+```sh
+sudo systemctl daemon-reload
+sudo systemctl enable vps-control-panel.service
+sudo systemctl start vps-control-panel.service
+```
 
 And that is all, you can use the panel now.
 
