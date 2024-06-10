@@ -1,5 +1,5 @@
 # Compatibility
-To install VPS Control Panel you need to have VMware Workstation installed  
+To install VPS Control Panel you need to have VMware Workstation installed\
 Bellow you can see a list of the supported VMware Workstation versions
 | Vmware Workstation version | Supported | Description                                                   |
 |----------------------------|:---------:|---------------------------------------------------------------|
@@ -19,9 +19,9 @@ Use the command below to clone the repo
 git clone https://github.com/Parham1258/VPS-Control-Panel
 ```
 > [!NOTE]
-> You should install python 3.12
-> Linux: `sudo apt-get install python3.12` and `sudo apt install python3-pip` (May vary depending on distro)  
-> Windows: Install the latest python version at https://www.python.org/ and make sure to use "Add to PATH"
+> You should install python 3.12\
+> Linux: `sudo apt-get install python3.12` and `sudo apt install python3-pip` (May vary depending on distro)\
+> Windows: Install the latest python version at https://www.python.org/ and make sure to use "Add to PATH"\
 
 Next you should run the following
 ```sh
@@ -41,7 +41,7 @@ python main.py
 ```
 
 > [!NOTE]
-> The command might be either `python` or `python3` depending of your os
+> The command might be either `python` or `python3` depending of your os\
 > If you're on linux, you can also use systemd to run it
 
 And that is all, you can use the panel now.
