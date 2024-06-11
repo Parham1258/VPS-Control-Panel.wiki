@@ -30,7 +30,9 @@ sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt update
 sudo apt install python3.12 -y
 sudo apt install curl
-sudo curl -sS https://bootstrap.pypa.io/get-pip.py
+sudo curl -sS https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+sudo python3.12 get-pip.py
+del get-pip.py
 ```
 > Windows: Install the latest Python version at https://www.python.org/ and make sure to use "Add to PATH"
 
