@@ -27,7 +27,7 @@ VMRUN_PATH = r'"C:\Program Files (x86)\VMware\VMware Workstation\vmrun.exe"'
 # Developer Options:
 Debug=False
 ```
-> ![IMPORTANT]
+> [!IMPORTANT]
 > If you're using Linux, you should change `VMRUN_PATH` to `/usr/bin/vmrun`
 # VM Paths file
 This file is where you add VMs to the VPS Control Panel\
