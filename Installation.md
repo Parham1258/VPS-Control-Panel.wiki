@@ -48,11 +48,11 @@ To install packages
 
 Now run the main.py with python
 ```sh
-python3.12 main.py
+python main.py
 ```
 
 > [!NOTE]
-> If you're on linux, you can also use the systemd config bellow to run it
+> If you're on Linux you should use `python3.12` instead of `python` in the command, also if you're on Linux you can also use the systemd config bellow to run it
 ```
 [Unit]
 Description=VPS Control Panel service
