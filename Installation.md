@@ -1,6 +1,6 @@
 # Compatibility
-To install VPS Control Panel you need to have VMware Workstation installed\
-Bellow you can see a list of the supported VMware Workstation versions
+To install the VPS Control Panel you need to have VMware Workstation installed\
+Below you can see a list of the supported VMware Workstation versions
 | Vmware Workstation version | Supported | Description                                                   |
 |----------------------------|:---------:|---------------------------------------------------------------|
 | 17+                        | ✅        | Latest version, This panel is also created with this version  |
@@ -31,9 +31,9 @@ sudo apt update
 sudo apt install python3.12 -y
 sudo curl -sS https://bootstrap.pypa.io/get-pip.py
 ```
-> Windows: Install the latest python version at https://www.python.org/ and make sure to use "Add to PATH"
+> Windows: Install the latest Python version at https://www.python.org/ and make sure to use "Add to PATH"
 
-Next you should run the following
+Next, you should run the following
 ```sh
 cd VPS-Control-Panel
 pip install -r requirements.txt
@@ -41,7 +41,7 @@ pip install -r requirements.txt
 
 To install packages
 > [!IMPORTANT]
-> Make sure to configure the VPS Control Panel in `Config.py` and the VM Paths in `VM Paths.json` before using it.
+> Make sure to configure the VPS Control Panel in `Config.py` and the VM Paths in `VM Paths.json` before using it, check [this](https://github.com/Parham1258/VPS-Control-Panel/wiki/Config) for more info.
 
 > [!WARNING]
 > Don't put the noVNC credentials for your servers unless you have noVNC in `/static/noVNC`; otherwise, it will fail.
@@ -52,7 +52,7 @@ python main.py
 ```
 
 > [!NOTE]
-> If you're on Linux you should use `python3.12` instead of `python` in the command, also if you're on Linux you can also use the systemd config bellow to run it
+> If you're on Linux you should use `python3.12` instead of `python` in the command, also if you're on Linux you can use the systemd config bellow to run it
 ```
 [Unit]
 Description=VPS Control Panel service
@@ -64,7 +64,7 @@ ExecStart=python3.12 /path/to/vps control panel/main.py
 [Install]
 WantedBy=multi-user.target
 ```
-> Write that with `sudo nano /etc/systemd/system/vps-control-panel.service` and then do the commands bellow
+> Write that with `sudo nano /etc/systemd/system/vps-control-panel.service` and then do the commands below
 ```sh
 sudo systemctl daemon-reload
 sudo systemctl enable vps-control-panel.service
