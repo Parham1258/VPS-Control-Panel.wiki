@@ -19,19 +19,18 @@ Use the command below to clone the repo
 git clone https://github.com/Parham1258/VPS-Control-Panel
 ```
 > [!NOTE]
-> You need git to run this command
-> If you're on Linux: `sudo apt install git`
+> You need git to run this command\
+> If you're on Linux: `sudo apt install git`\
 > You should also install python 3.12\
 > Linux:
 ```sh
-apt update && apt upgrade -y
-apt install software-properties-common -y
-add-apt-repository ppa:deadsnakes/ppa
-apt update
-apt install python3.12 -y
-curl -sS https://bootstrap.pypa.io/get-pip.py
+sudo apt update && sudo apt upgrade -y
+sudo apt install software-properties-common -y
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt install python3.12 -y
+sudo curl -sS https://bootstrap.pypa.io/get-pip.py
 ```
-> [!NOTE]
 > Windows: Install the latest python version at https://www.python.org/ and make sure to use "Add to PATH"
 
 Next you should run the following
