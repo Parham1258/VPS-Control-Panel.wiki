@@ -44,7 +44,7 @@ pip install -r requirements.txt
 
 To install packages
 > [!IMPORTANT]
-> Make sure to configure the VPS Control Panel in `Config.py` and the VM Paths in `VM Paths.json` before using it, check [this](https://github.com/Parham1258/VPS-Control-Panel/wiki/Config) for more info.
+> Make sure to configure the VPS Control Panel in `Config.py` and the VM Paths in `VM Paths.json` before using it [Learn more](https://github.com/Parham1258/VPS-Control-Panel/wiki/Config)
 
 > [!WARNING]
 > Don't put the noVNC credentials for your servers unless you have noVNC in `/static/noVNC`; otherwise, it will fail.
