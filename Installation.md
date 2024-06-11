@@ -72,6 +72,3 @@ sudo systemctl start vps-control-panel.service
 ```
 
 And that is all, you can use the panel now.
-
-> [!NOTE]
-> To add/remove servers from the VPS Control Panel, edit the `VM Paths.json` and it will be automatically reloaded
