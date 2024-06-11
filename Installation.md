@@ -64,7 +64,6 @@ ExecStart=python3.12 /path/to/vps control panel/main.py
 [Install]
 WantedBy=multi-user.target
 ```
-> [!NOTE]
 > Write that with `sudo nano /etc/systemd/system/vps-control-panel.service` and then do the commands bellow
 ```sh
 sudo systemctl daemon-reload
