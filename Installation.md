@@ -49,9 +49,18 @@ To install packages
 > [!WARNING]
 > Don't put the noVNC credentials for your servers unless you have noVNC in `/static/noVNC`; otherwise, it will fail.
 
-Now run the main.py with python
+If you're on Linux, you should also make the start script executable
 ```sh
-python main.py
+chmod +x ./start.sh
+```
+Now run the start script\
+On Linux:
+```sh
+./start.sh
+```
+On Windows:
+```sh
+start.bat
 ```
 
 > [!NOTE]
@@ -63,7 +72,7 @@ After=multi-user.target
 [Service]
 Type=simple
 Restart=always
-ExecStart=python3.12 /path/to/vps control panel/main.py
+ExecStart=/path/to/vps control panel/start.sh
 [Install]
 WantedBy=multi-user.target
 ```
