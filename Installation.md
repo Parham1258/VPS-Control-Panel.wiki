@@ -41,6 +41,8 @@ Next, you should run the following
 cd VPS-Control-Panel
 pip install -r requirements.txt
 ```
+> [!NOTE]
+> If you got the error `ERROR: Cannot uninstall 'blinker'. It is a distutils installed project and thus we cannot accurately determine which files belong to it which would lead to only a partial uninstall.` do `sudo apt remove python3-blinker` and then run the command again
 
 To install packages
 > [!IMPORTANT]
@@ -71,11 +73,12 @@ Description=VPS Control Panel service
 After=multi-user.target
 [Service]
 Type=simple
-Restart=always
+WorkingDirectory=/path/to/vps control panel/
 ExecStart=/path/to/vps control panel/start.sh
 [Install]
 WantedBy=multi-user.target
 ```
+> Make sure to replace `/path/to/vps control panel/` with the VPS Control Panel directory path
 > Write that with `sudo nano /etc/systemd/system/vps-control-panel.service` and then do the commands below
 ```sh
 sudo systemctl daemon-reload
