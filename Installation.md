@@ -21,7 +21,7 @@ git clone https://github.com/Parham1258/VPS-Control-Panel
 > [!NOTE]
 > You need git to run this command\
 > If you're on Linux: `sudo apt install git`\
-> You should also install python 3.12\
+> You should also install Python 3.12\
 > Linux:
 ```sh
 sudo apt update && sudo apt upgrade -y
@@ -52,7 +52,7 @@ python main.py
 ```
 
 > [!NOTE]
-> If you're on Linux you should use `python3.12` instead of `python` in the command, also if you're on Linux you can use the systemd config bellow to run it
+> If you're on Linux you should use `python3.12` instead of `python` in the command, also if you're on Linux you can use the systemd config below to run it
 ```
 [Unit]
 Description=VPS Control Panel service
