@@ -41,10 +41,10 @@ Next, you should run the following
 cd VPS-Control-Panel
 pip install -r requirements.txt
 ```
+To install packages
 > [!NOTE]
 > If you got the error `ERROR: Cannot uninstall 'blinker'. It is a distutils installed project and thus we cannot accurately determine which files belong to it which would lead to only a partial uninstall.` do `sudo apt remove python3-blinker` and then run the command again
 
-To install packages
 > [!IMPORTANT]
 > Make sure to configure the VPS Control Panel in `Config.py` and the VM Paths in `VM Paths.json` before using it [Learn more](https://github.com/Parham1258/VPS-Control-Panel/wiki/Config)
 
