@@ -51,7 +51,7 @@ To install packages
 
 If you're on Linux, you should also make the start script executable
 ```sh
-chmod +x ./start.sh
+chmod +x start.sh
 ```
 Now run the start script\
 On Linux:
