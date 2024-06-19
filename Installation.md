@@ -66,7 +66,7 @@ start.bat
 ```
 
 > [!NOTE]
-> If you're on Linux you should use `python3.12` instead of `python` in the command, also if you're on Linux you can use the systemd config below to run it
+> If you're on Linux you can use the systemd config below to run it
 ```
 [Unit]
 Description=VPS Control Panel service
