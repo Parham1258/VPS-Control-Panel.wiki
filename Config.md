@@ -39,3 +39,6 @@ This file will also be automatically reloaded once you edit it
     "ID of the server": ["path\\to\\your\\vm\\vmx", "The key that will be used for accessing the server", "Name of the server", "noVNC Port (Remove this if you don't want it)", "noVNC Password (Remove this if you don't want it)"]
 }
 ```
+> [!WARNING]
+> Don't put the noVNC credentials for your servers unless you have noVNC in `/static/noVNC`; otherwise, it will fail.
+> [Here](https://github.com/Parham1258/VPS-Control-Panel/wiki/noVNC) you can see how to setup noVNC
