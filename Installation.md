@@ -13,6 +13,12 @@ Compatible Operating Systems
 | Windows 🪟  | ✅        | This panel is also created with Windows |
 | Linux 🐧   | ✅        | Extra steps required                    |
 
+## Windows Easy Install
+To use Windows Install Script
+- First, install the latest version of Python from https://www.python.org/ and make sure to check the `Add to PATH`
+- Download [this file](https://github.com/Parham1258/VPS-Control-Panel/blob/main/Install.bat) and run it
+
+The setup should guide you
 # Steps
 Use the command below to clone the repo
 ```sh
