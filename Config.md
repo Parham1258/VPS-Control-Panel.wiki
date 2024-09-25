@@ -32,6 +32,9 @@ Language=None # ISO language code (example: en for English) defaults to en if in
 # Developer Options:
 Debug=False
 ```
+> [!NOTE]  
+> You can disable the NAT Loopback feature by setting it to an empty string ""
+
 > [!IMPORTANT]
 > If you're using Linux, you should change `VMRUN_PATH` to `/usr/bin/vmrun`
 # VM Paths file
